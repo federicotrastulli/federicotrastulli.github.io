@@ -189,5 +189,6 @@
 .author__avatar img {
   aspect-ratio: 1;
   object-fit: cover;
-  border-radius: 12px;   /* swap this line to try shapes */
+  border-radius: 0;
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
 }
