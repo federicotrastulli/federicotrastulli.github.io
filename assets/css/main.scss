@@ -181,3 +181,13 @@
 .article-card:last-of-type {
   border-bottom: none;
 }
+
+/* ===============================
+   Profile photo shape
+   =============================== */
+
+.author__avatar img {
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 0;   /* swap this line to try shapes */
+}
