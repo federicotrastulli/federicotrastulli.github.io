@@ -187,8 +187,9 @@
    =============================== */
 
 .author__avatar img {
-  aspect-ratio: 1;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
-  border-radius: 0;
-  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  object-position: center 20%;
+  border-radius: 8px;
+  clip-path: none;
 }
